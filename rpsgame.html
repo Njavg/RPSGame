@@ -4,11 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="rpsgame.js"></script>
+      
 </head>
 <body>
-    <button id="signButton">Check star sign</button>
-    <pre id="log"></pre>
-    <pre id="log1"></pre>
+    <div id="gameModeSelection">
+      <p>Elige el modo de juego: </p>
+      <button class="modeBtn" data-points="1">1 Punto</button>
+      <button class="modeBtn" data-points="3">3 Puntos</button>
+      <button class="modeBtn" data-points="5">5 Puntos</button>
+    </div>
+
+    <!-- Área de botones para jugar -->
+    <div id="userChoices" style="display:none;">
+      <button id="btnPiedra">Piedra</button>
+      <button id="btnPapel">Papel</button>
+      <button id="btnTijeras">Tijeras</button>
+    </div>
+
+    <p id="log"></p>
+    <p id="log1"></p>
+    <p id="log2"></p>
+    <p id="score"></p>
+    <p id="log3"></p>
+    <p id="log4"></p>
+
+
+    <button id="resetBtn" style="display:none;">Reiniciar Juego</button>
+ 
+
+    <script src="rpsgame.js"></script> 
 </body>
 </html>
